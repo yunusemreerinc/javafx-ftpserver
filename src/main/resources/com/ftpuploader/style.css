@@ -1,0 +1,46 @@
+.root {
+    -fx-font-size: 13px;
+    -fx-accent: #1f6feb;
+    -fx-focus-color: #1f6feb;
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.button.primary {
+    -fx-base: #1f6feb;
+    -fx-text-fill: white;
+}
+
+.detail-name {
+    -fx-text-fill: #57606a;
+}
+
+.text-field.detail-value {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 2 0 2 0;
+}
+
+.warning {
+    -fx-background-color: #fff4d6;
+    -fx-text-fill: #6b4700;
+    -fx-padding: 6 10 6 10;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.mono {
+    -fx-font-family: "monospace";
+    -fx-font-size: 12px;
+}
